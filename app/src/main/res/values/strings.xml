@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PVLock</string>
+
+    <string name="accessibility_service_description">
+        Servicio de control de aplicaciones empresariales
+    </string>
+</resources>
