@@ -26,11 +26,11 @@ class PinRepository(context: Context) {
     init {
         // Valores únicamente para pruebas iniciales.
         if (!prefs.contains(KEY_ADMIN)) {
-            guardarPin(KEY_ADMIN, "1829")
+            guardarPin(KEY_ADMIN, "xxxx")
         }
 
         if (!prefs.contains(KEY_APPS)) {
-            guardarPin(KEY_APPS, "2684")
+            guardarPin(KEY_APPS, "xxxx")
         }
     }
 
