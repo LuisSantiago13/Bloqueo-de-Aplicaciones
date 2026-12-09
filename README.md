@@ -34,8 +34,8 @@ Permitir que un administrador de una empresa:
 
 `PinRepository` crea inicialmente dos PIN, usados únicamente como valores de prueba:
 
-- PIN de administrador: `1829`
-- PIN de aplicaciones: `2684`
+- PIN de administrador: `xxxx`
+- PIN de aplicaciones: `xxxx`
 
 Estos valores deben sustituirse por un mecanismo seguro de alta/cambio antes de usar la aplicación en producción. Consulte [Administración de PIN](docs/ARQUITECTURA.md#seguridad-y-pines).
 
